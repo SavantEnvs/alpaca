@@ -1,0 +1,9 @@
+project: savantenvs/alpaca
+target: fuzz_default
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_default/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_default
+    libfuzzer: true
+    timeout: 5
